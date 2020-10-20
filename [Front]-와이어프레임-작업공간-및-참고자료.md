@@ -21,3 +21,4 @@
 - [WHO COVID-19 Dashboard](https://covid19.who.int/)
 - [Coronaboard](https://coronaboard.com/)
 - [Coronavirus-Monitor](https://interaktiv.morgenpost.de/corona-virus-karte-infektionen-deutschland-weltweit/)
+- [Johns Hopkins Univ. COVID-19 Dashboard](https://gisanddata.maps.arcgis.com/apps/opsdashboard/index.html#/bda7594740fd40299423467b48e9ecf6)
