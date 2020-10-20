@@ -1,5 +1,5 @@
 ## 와이어프레임 작업공간
-[와이어프레임 - Figma](https://www.figma.com/file/1oCktZjLBwWoL0DgLbmFLr/COVID19-Word-Cloud?node-id=0%3A1)
+[와이어프레임 - Figma](https://www.figma.com/file/NXr9qJ3hyAcfTk0OBrttv1/COVID19-Word-Cloud?node-id=8%3A6441)
 
 ## 디자인 참고자료
 - Landing & Information & Precautions page
