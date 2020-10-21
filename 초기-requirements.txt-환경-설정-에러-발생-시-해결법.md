@@ -7,7 +7,7 @@ ERROR: Could not install packages due to an EnvironmentError: [Errno 2] No such 
 ```
 
 ## 해결 방법
-아래의 세 패키지 직접 설치 후 다시 전체 패키지 설치
+아래의 세 패키지(wordcloud, olefile, tornado) 직접 설치 후 다시 전체 패키지 설치
 ```
 pip install wordcloud
 pip install olefile
